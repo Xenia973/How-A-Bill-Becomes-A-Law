@@ -1,3 +1,4 @@
+function init(){
 //This is the beginning, so I need to introduce the rules.
 console.log('Hello! This game will hopefully teach you how a bill becomes a law.')
 let numberOfPlayers = ''
@@ -15,7 +16,7 @@ let president = ''
     //step 1
     console.log('Step 1: any bill starts off as an idea.');
     
-    bill = prompt('Pick a number between 1 & 7');
+    bill = prompt('Pick a number between 1 & 7'); 
     //the 7 possible bills
     if (bill === '1'){
       console.log('The bill you are working with is:\n \'Protecting privacy rights\'');
@@ -138,3 +139,25 @@ let president = ''
     }
   
 //prompt returns a string, so when I put var === '__' I need to put '' around __
+}
+//display the intro text, then add a couple of buttons
+//add a button after every step
+
+const btn=document.getElementById("submit")
+console.log(button)
+button.addEventListener("click",displayResults)
+
+function displayResults(){
+  const result=calculations()
+  console.log(result)
+  display.textContent="The result of the calculation is "+result
+}
+
+function calculations(){
+  const userInput=parseFloat(document.getElementById("num").value)
+  console.log(userInput)
+  const display=document.getElementById("display")
+  console.log(display)
+  const result=userInput*10
+  return result
+}
