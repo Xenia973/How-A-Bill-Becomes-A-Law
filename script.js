@@ -142,8 +142,11 @@ let president = ''
 }
 //display the intro text, then add a couple of buttons
 //add a button after every step
+function step1(){
+  
+}
 
-const btn=document.getElementById("submit")
+const button=document.getElementById("submit")
 console.log(button)
 button.addEventListener("click",displayResults)
 
@@ -161,3 +164,18 @@ function calculations(){
   const result=userInput*10
   return result
 }
+if (bill === '1'){
+      console.log('The bill you are working with is:\n \'Protecting privacy rights\'');
+    } else if (bill === '2') {
+      console.log('The bill you are working with is:\n\'Advocacy against animal poaching\'');
+    } else if (bill === '3') {
+       console.log('The bill you are working with is:\n\'Stricter regulations and standarts for non-GMO food\'');
+    } else if (bill === '4') {
+       console.log('The bill you are working with is:\n\'Making health care more affordable\'');
+    } else if (bill === '5') {
+       console.log('The bill you are working with is:\n\'Better sanitation in public places\'');
+    } else if (bill === '6') {
+       console.log('The bill you are working with is:\n\'Public transportation safety regulations\'');
+    } else {
+       console.log('The bill you are working with is:\n\'Better safety for kids\'');
+    }
